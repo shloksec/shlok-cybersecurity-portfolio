@@ -151,7 +151,22 @@ I am not claiming to know everything.
 I am here to learn, build and improve.
 
 ---
+## 09//Writing
 
+
+
+
+
+05 // ACHIEVEMENTS
+🟢 Achievement #001 — GitHub Portfolio Setup
+Date: November 2026
+Category: Portfolio Development
+Status: Completed
+- Created my personal cybersecurity GitHub portfolio.
+- Designed a terminal-style README.
+- Established my SOC Analyst L1 learning roadmap.
+- Organised sections for future labs and projects.
+Outcome: Established my personal space to document my cybersecurity learning journey.
 <div align="center">
 
 ### `SYSTEM STATUS: ONLINE` 🟢
