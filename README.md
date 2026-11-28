@@ -1,46 +1,41 @@
 # 🟢 SHLOK@CYBER-LAB
 
-**Aspiring SOC Analyst | Cybersecurity Learner**
+**Aspiring SOC Analyst L1 | Cybersecurity Beginner**
 
-![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-green?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Status-Learning-brightgreen?style=for-the-badge)
-![Level](https://img.shields.io/badge/Level-Beginner-darkgreen?style=for-the-badge)
+Welcome to my cybersecurity learning portfolio.
+
+I'm currently building my foundations in cybersecurity through practical exercises, guided labs, and personal projects.
+
+## 🎯 Career Goal
+To develop the knowledge and practical skills needed to work as a Security Operations Centre (SOC) Analyst.
+
+## 📚 Currently Learning
+- Cybersecurity fundamentals
+- Computer networking
+- Linux fundamentals
+- Python basics
+- Security operations concepts
+
+## 🧪 Hands-on Learning
+- TryHackMe: Getting started
+- Beginner cybersecurity labs
+- Documenting practical learning exercises
+
+## 🛠️ Projects
+*Projects will be added here as I complete and document them.*
+
+## 📈 Learning Progress
+- [ ] Networking fundamentals
+- [ ] Linux fundamentals
+- [ ] Windows fundamentals
+- [ ] Python basics
+- [ ] First TryHackMe learning path
+- [ ] First documented practical project
+
+## 📄 Resume
+Beginner resume — currently developing foundational skills.
 
 ---
 
-## 💻 `whoami`
-
-Hello! I'm Shlok, a student learning cybersecurity and working towards becoming a **SOC Analyst (Level 1)**.
-
-I enjoy learning how computers, networks, and security systems work.
-
-## 🛡️ About Me
-
-- 🎯 Goal: Become a SOC Analyst L1
-- 💻 Learning cybersecurity from the basics
-- 🌐 Interested in networking and Linux
-- 🐍 Starting to learn Python
-- 📚 Building practical projects step by step
-
-## 📡 Currently Learning
-
-- [ ] Introduction to Cybersecurity
-- [ ] Networking Fundamentals
-- [ ] Linux Basics
-- [ ] Python Programming
-- [ ] Windows Security Fundamentals
-
-## 🔬 My Projects
-
-Projects will be added here as I complete them.
-
-- [ ] Home Network Diagram
-- [ ] Linux Command Notebook
-- [ ] Python Log Analyzer
-- [ ] Phishing Awareness Report
-- [ ] Beginner SOC Incident Reports
-
-## 🧰 Tools & Technologies
-
-![Linux](https://img.shields.io/badge/Linux-Learning-green?logo=linux)
-![Python
+**Status:** Learning in progress.  
+**Principle:** Learn it. Practise it. Document it.
